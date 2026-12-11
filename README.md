@@ -2,6 +2,12 @@
 
 A read-only FastAPI service that provides a React Native client with an index of flashcard collections and their Markdown content. Collections are stored as Markdown files; the API returns their content as data and does not render it. The API currently has no authentication.
 
+## Production
+
+**[Open the production API documentation](https://api-flashcard.johnwenaus.vercel.app/docs)**
+
+API base URL: <https://api-flashcard.johnwenaus.vercel.app/docs>
+
 ## Collection data
 
 `content/flashcards.md` is the source of truth for the collection list. Add one relative Markdown link for each collection, with the link text as its title. The linked filename (without `.md`) becomes the collection ID. For example:
@@ -86,4 +92,4 @@ Use the collection's `url` from that response to fetch its content, and keep `AP
 
 ## Deployment
 
-Vercel is the intended deployment target, but deployment configuration and deployment verification are not yet complete. Once deployed, verify the health check, list and content endpoints, `/docs`, and `/openapi.json`.
+The API is deployed on Vercel. Use the production documentation above to explore the live endpoints.
